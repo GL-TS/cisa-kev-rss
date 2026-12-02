@@ -4,33 +4,7 @@
 <title>CISA KEV Daily Feed</title>
 <link>https://GL-TS.github.io/cisa-kev-rss/rss.xml</link>
 <description>CISA KEV vulnerabilities added yesterday</description>
-<lastBuildDate>2026-12-01 11:21:40 Europe/Rome</lastBuildDate>
-
-    <item>
-        <title>CVE-2026-125160 - TYPO3 - TYPO3 CMS</title>
-        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160</link>
-        <guid isPermaLink="false">CVE-2026-125160</guid>
-        <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        <description><![CDATA[
-<b>TYPO3 CMS Information Disclosure Vulnerability</b><br/>
-Vendor: TYPO3<br/>
-Product: TYPO3 CMS<br/><br/>
-TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.
-        ]]></description>
-    </item>
-
-    <item>
-        <title>CVE-2026-61500 - Rejetto - HTTP File Server (HFS)</title>
-        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500</link>
-        <guid isPermaLink="false">CVE-2026-61500</guid>
-        <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-        <description><![CDATA[
-<b>Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability</b><br/>
-Vendor: Rejetto<br/>
-Product: HTTP File Server (HFS)<br/><br/>
-Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.
-        ]]></description>
-    </item>
+<lastBuildDate>2026-12-02 18:13:05 Europe/Rome</lastBuildDate>
 
 </channel>
 </rss>
