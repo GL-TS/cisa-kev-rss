@@ -4,7 +4,20 @@
 <title>CISA KEV Daily Feed</title>
 <link>https://GL-TS.github.io/cisa-kev-rss/rss.xml</link>
 <description>CISA KEV vulnerabilities added yesterday</description>
-<lastBuildDate>2026-12-07 03:58:37 Europe/Rome</lastBuildDate>
+<lastBuildDate>2026-12-08 08:23:39 Europe/Rome</lastBuildDate>
+
+    <item>
+        <title>CVE-2026-145693 - Microsoft - Exchange Server</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693</link>
+        <guid isPermaLink="false">CVE-2026-145693</guid>
+        <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</b><br/>
+Vendor: Microsoft<br/>
+Product: Exchange Server<br/><br/>
+Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.
+        ]]></description>
+    </item>
 
 </channel>
 </rss>
