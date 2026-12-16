@@ -4,7 +4,33 @@
 <title>CISA KEV Daily Feed</title>
 <link>https://GL-TS.github.io/cisa-kev-rss/rss.xml</link>
 <description>CISA KEV vulnerabilities added yesterday</description>
-<lastBuildDate>2026-12-15 16:54:14 Europe/Rome</lastBuildDate>
+<lastBuildDate>2026-12-16 10:41:32 Europe/Rome</lastBuildDate>
+
+    <item>
+        <title>CVE-2026-142119 - ONLYOFFICE - Workspace</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142119</link>
+        <guid isPermaLink="false">CVE-2026-142119</guid>
+        <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability</b><br/>
+Vendor: ONLYOFFICE<br/>
+Product: Workspace<br/><br/>
+ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-123903 - Broadcom - VMware vCenter Server</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903</link>
+        <guid isPermaLink="false">CVE-2026-123903</guid>
+        <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Broadcom VMware vCenter Server Improper Authentication Vulnerability</b><br/>
+Vendor: Broadcom<br/>
+Product: VMware vCenter Server<br/><br/>
+Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.
+        ]]></description>
+    </item>
 
 </channel>
 </rss>
