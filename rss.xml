@@ -4,44 +4,135 @@
 <title>CISA KEV Daily Feed</title>
 <link>https://GL-TS.github.io/cisa-kev-rss/rss.xml</link>
 <description>CISA KEV vulnerabilities added yesterday</description>
-<lastBuildDate>2026-12-18 02:11:27 Europe/Rome</lastBuildDate>
+<lastBuildDate>2026-12-19 01:59:35 Europe/Rome</lastBuildDate>
 
     <item>
-        <title>CVE-2026-151754 - Barracuda Networks - Email Security Gateway (ESG)</title>
-        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754</link>
-        <guid isPermaLink="false">CVE-2026-151754</guid>
-        <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        <title>CVE-2026-152070 - Acronis - Acronis Backup</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070</link>
+        <guid isPermaLink="false">CVE-2026-152070</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[
-<b>Barracuda Email Security Gateway OS Command Injection Vulnerability</b><br/>
-Vendor: Barracuda Networks<br/>
-Product: Email Security Gateway (ESG)<br/><br/>
-Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.
+<b>Acronis Backup Improper Authorization Vulnerability</b><br/>
+Vendor: Acronis<br/>
+Product: Acronis Backup<br/><br/>
+Acronis Backup plugin for cPanel &amp; WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.
         ]]></description>
     </item>
 
     <item>
-        <title>CVE-2026-154269 - Drupal - Core</title>
-        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269</link>
-        <guid isPermaLink="false">CVE-2026-154269</guid>
-        <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        <title>CVE-2026-152079 - Acronis - Acronis Backup</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079</link>
+        <guid isPermaLink="false">CVE-2026-152079</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[
-<b>Drupal Core Missing Authorization Vulnerability</b><br/>
-Vendor: Drupal<br/>
-Product: Core<br/><br/>
-Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.
+<b>Acronis Backup OS Command Injection Vulnerability</b><br/>
+Vendor: Acronis<br/>
+Product: Acronis Backup<br/><br/>
+Acronis Backup plugin for cPanel &amp; WHM contains an OS command injection vulnerability that allows for local privilege escalation.
         ]]></description>
     </item>
 
     <item>
-        <title>CVE-2026-133146 - Ping Identity - PingAM</title>
-        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146</link>
-        <guid isPermaLink="false">CVE-2026-133146</guid>
-        <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+        <title>CVE-2026-146888 - Mitel - MiCollab</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888</link>
+        <guid isPermaLink="false">CVE-2026-146888</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[
-<b>Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability</b><br/>
-Vendor: Ping Identity<br/>
-Product: PingAM<br/><br/>
-Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.
+<b>Mitel MiCollab OS Command Injection Vulnerability</b><br/>
+Vendor: Mitel<br/>
+Product: MiCollab<br/><br/>
+Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-146879 - Mitel - MiCollab</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879</link>
+        <guid isPermaLink="false">CVE-2026-146879</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Mitel MiCollab Use of Hard-coded Credentials Vulnerability</b><br/>
+Vendor: Mitel<br/>
+Product: MiCollab<br/><br/>
+Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-146868 - Mitel - MiCollab and MiVoice</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868</link>
+        <guid isPermaLink="false">CVE-2026-146868</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability</b><br/>
+Vendor: Mitel<br/>
+Product: MiCollab and MiVoice<br/><br/>
+Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-146859 - Mitel - MiCollab</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146859</link>
+        <guid isPermaLink="false">CVE-2026-146859</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Mitel MiCollab OS Command Injection Vulnerability</b><br/>
+Vendor: Mitel<br/>
+Product: MiCollab<br/><br/>
+Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-146857 - Mitel - MiCollab</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857</link>
+        <guid isPermaLink="false">CVE-2026-146857</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Mitel MiCollab SQL Injection Vulnerability</b><br/>
+Vendor: Mitel<br/>
+Product: MiCollab<br/><br/>
+Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-155117 - Mitel - MiCollab</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155117</link>
+        <guid isPermaLink="false">CVE-2026-155117</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Mitel MiCollab Untrusted Search Path Vulnerability</b><br/>
+Vendor: Mitel<br/>
+Product: MiCollab<br/><br/>
+Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-155111 - Mitel - MiCollab</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155111</link>
+        <guid isPermaLink="false">CVE-2026-155111</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability</b><br/>
+Vendor: Mitel<br/>
+Product: MiCollab<br/><br/>
+Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-155112 - Mitel - MiCollab</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155112</link>
+        <guid isPermaLink="false">CVE-2026-155112</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Mitel MiCollab OS Command Injection Vulnerability</b><br/>
+Vendor: Mitel<br/>
+Product: MiCollab<br/><br/>
+Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.
         ]]></description>
     </item>
 
