@@ -4,7 +4,33 @@
 <title>CISA KEV Daily Feed</title>
 <link>https://GL-TS.github.io/cisa-kev-rss/rss.xml</link>
 <description>CISA KEV vulnerabilities added yesterday</description>
-<lastBuildDate>2026-12-22 03:59:16 Europe/Rome</lastBuildDate>
+<lastBuildDate>2026-12-23 02:56:23 Europe/Rome</lastBuildDate>
+
+    <item>
+        <title>CVE-2026-138442 - ServiceNow - ServiceNow AI Platform</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442</link>
+        <guid isPermaLink="false">CVE-2026-138442</guid>
+        <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>ServiceNow AI Platform Unsafe Reflection Vulnerability</b><br/>
+Vendor: ServiceNow<br/>
+Product: ServiceNow AI Platform<br/><br/>
+ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.
+        ]]></description>
+    </item>
+
+    <item>
+        <title>CVE-2026-145459 - Apple - iOS and iPadOS</title>
+        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459</link>
+        <guid isPermaLink="false">CVE-2026-145459</guid>
+        <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        <description><![CDATA[
+<b>Apple iOS and iPadOS SQL Injection Vulnerability</b><br/>
+Vendor: Apple<br/>
+Product: iOS and iPadOS<br/><br/>
+Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.
+        ]]></description>
+    </item>
 
 </channel>
 </rss>
