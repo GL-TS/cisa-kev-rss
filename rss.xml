@@ -4,20 +4,7 @@
 <title>CISA KEV Daily Feed</title>
 <link>https://GL-TS.github.io/cisa-kev-rss/rss.xml</link>
 <description>CISA KEV vulnerabilities added yesterday</description>
-<lastBuildDate>2027-01-01 03:23:30 Europe/Rome</lastBuildDate>
-
-    <item>
-        <title>CVE-2026-160777 - Halo Service Solutions - HaloPSA</title>
-        <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777</link>
-        <guid isPermaLink="false">CVE-2026-160777</guid>
-        <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
-        <description><![CDATA[
-<b>Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability</b><br/>
-Vendor: Halo Service Solutions<br/>
-Product: HaloPSA<br/><br/>
-Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.
-        ]]></description>
-    </item>
+<lastBuildDate>2027-01-02 03:24:22 Europe/Rome</lastBuildDate>
 
 </channel>
 </rss>
